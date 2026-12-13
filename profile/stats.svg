@@ -66,12 +66,12 @@
   <g class="fade" style="animation-delay: 850ms" transform="translate(25, 226)">
     <svg x="0" y="-12" width="16" height="16" viewBox="0 0 16 16" fill="#8be9fd"><path d="M2 5.5a3.5 3.5 0 1 1 5.898 2.549 5.508 5.508 0 0 1 3.034 4.084.75.75 0 1 1-1.482.235 4 4 0 0 0-7.9 0 .75.75 0 0 1-1.482-.236A5.507 5.507 0 0 1 3.102 8.05 3.493 3.493 0 0 1 2 5.5ZM11 4a3.001 3.001 0 0 1 2.22 5.018 5.01 5.01 0 0 1 2.56 3.012.749.749 0 0 1-.885.954.752.752 0 0 1-.549-.514 3.507 3.507 0 0 0-2.522-2.372.75.75 0 0 1-.574-.73v-.352a.75.75 0 0 1 .416-.672A1.5 1.5 0 0 0 11 5.5.75.75 0 0 1 11 4Zm-5.5-.5a2 2 0 1 0-.001 3.999A2 2 0 0 0 5.5 3.5Z"/></svg>
     <text x="26" y="0" class="label">Followers:</text>
-    <text x="290" y="0" class="value" text-anchor="end">13</text>
+    <text x="290" y="0" class="value" text-anchor="end">14</text>
   </g>
   <g transform="translate(400, 130)">
     <circle r="46" fill="none" stroke="#3a3c4e" stroke-width="7"/>
     <circle r="46" fill="none" stroke="url(#accent)" stroke-width="7" stroke-linecap="round"
-      transform="rotate(-90)" stroke-dasharray="289.03" stroke-dashoffset="222.64"
+      transform="rotate(-90)" stroke-dasharray="289.03" stroke-dashoffset="222.21"
       style="--full: 289.03; animation: grow 1.2s ease-out forwards"/>
     <text y="10" class="big" text-anchor="middle">C+</text>
     <text y="76" class="muted" text-anchor="middle">Top 77% · Rank</text>
